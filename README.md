@@ -206,6 +206,11 @@ If you use this framework in your research, please cite:
 }
 ```
 
+## Output
+<img width="1915" height="962" alt="Screenshot 2025-11-24 130406" src="https://github.com/user-attachments/assets/11ba0f06-afb7-4991-aa6f-44efdc21810f" />
+
+
+
 ## Acknowledgments
 
 Based on research from:
@@ -213,18 +218,6 @@ Based on research from:
 - Chinta et al. - Privacy-Preserving AML
 - McMahan et al. (2017) - FedAvg Algorithm
 
-## Contact
 
-For questions or support:
-- Email: support@yourorg.com
-- Issues: GitHub Issues
-- Discord: [Community Server]
 
-## Roadmap
 
-- [x] Phase 1: Framework Development
-- [x] Phase 2: Privacy Integration
-- [x] Phase 3: Fraud Detection Model
-- [ ] Phase 4: Testing and Evaluation
-- [ ] Phase 5: Production Deployment
-- [ ] Phase 6: Multi-Region Support
